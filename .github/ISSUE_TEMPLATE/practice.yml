@@ -1,0 +1,19 @@
+name: Report a problem or suggest a change
+description: Tell us what would make STAR Voting Organizer easier to use.
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: What were you trying to do?
+      description: Use invented names and example.com addresses only. Leave out account details, real voters and private links.
+      placeholder: I opened the book club election and tried to remind the remaining voters.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened and what did you expect?
+  - type: input
+    id: context
+    attributes:
+      label: Browser and device (optional)
