@@ -8,6 +8,21 @@ export function Help() {
       </a>
       <h1>Organizer help</h1>
       <section className="paper">
+        <h2>Who can register?</h2>
+        <p>
+          Anyone with a ChatGPT account can <a href="#home">sign in</a> and
+          choose <strong>Create organizer profile</strong>. The site saves your
+          practice group, elections and inbox under that account.
+        </p>
+        <p>
+          Use <strong>Copy sign-up link</strong> at the bottom of the hosted
+          site to share Organizer. Each person gets their own workspace. To
+          practice together in one poll,{" "}
+          <a href="https://star-voting-room.mobileoleander3.chatgpt.site/">
+            use the Room
+          </a>
+          .
+        </p>
         <h2>Try a vote in five minutes</h2>
         <ol>
           <li>
@@ -66,12 +81,18 @@ export function Help() {
           This tool provides no assurance of voter identity, secrecy or
           certification.
         </p>
-        <p>
-          <a href={github + "/blob/main/docs/bettervoting.md"}>
-            BetterVoting design notes
-          </a>{" "}
-          · <a href={github + "/blob/main/docs/mac.md"}>Hosting on a Mac</a>
-        </p>
+        <details>
+          <summary>Project links for GitHub collaborators</summary>
+          <p>These links require access to the private repository.</p>
+          <p>
+            <a href={github + "/issues/new/choose"}>Report an issue</a> ·{" "}
+            <a href={github}>GitHub</a> ·{" "}
+            <a href={github + "/blob/main/docs/bettervoting.md"}>
+              BetterVoting design notes
+            </a>{" "}
+            · <a href={github + "/blob/main/docs/mac.md"}>Hosting on a Mac</a>
+          </p>
+        </details>
       </section>
     </div>
   );

@@ -1014,3 +1014,16 @@ legend {
   color: #496263;
   font-size: 0.94rem;
 }
+.share {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+.share [role="status"]:empty {
+  display: none;
+}
+.share input {
+  max-width: 100%;
+}

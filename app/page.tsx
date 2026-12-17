@@ -9,10 +9,10 @@ import {
   FlaskConical,
   X,
   LifeBuoy,
-  ExternalLink,
+  Link2,
 } from "lucide-react";
 import { type Workspace, type View } from "../lib/election";
-import { github, type Submit, type Prompt } from "./ui";
+import { type Submit, type Prompt } from "./ui";
 import { Welcome, Dashboard } from "./dashboard";
 import { Manage, Editor } from "./manage";
 import { InboxPage, Letter, Ballot } from "./inbox";
@@ -64,6 +64,39 @@ function Confirmation({
         </button>
       </div>
     </dialog>
+  );
+}
+
+function ShareOrganizer() {
+  const [feedback, setFeedback] = useState("");
+  async function copyLink() {
+    // Copy the public entry point only, even from a ballot or invitation.
+    const home = new URL("/", window.location.origin).href;
+    try {
+      await navigator.clipboard.writeText(home);
+      setFeedback("Sign-up link copied");
+    } catch {
+      setFeedback(home);
+    }
+  }
+  return (
+    <div className="share">
+      <button className="plain" onClick={copyLink}>
+        <Link2 /> Copy sign-up link
+      </button>
+      <div role="status">
+        {feedback.startsWith("https://") || feedback.startsWith("http://") ? (
+          <input
+            aria-label="Sign-up link"
+            readOnly
+            value={feedback}
+            onFocus={(ev) => ev.target.select()}
+          />
+        ) : (
+          feedback
+        )}
+      </div>
+    </div>
   );
 }
 
@@ -301,16 +334,8 @@ export default function App() {
           <FlaskConical size={17} />
           Practice only · Fictional voters
         </span>
-        <a
-          href={github + "/issues/new/choose"}
-          target="_blank"
-          rel="noreferrer"
-        >
-          Report an issue <ExternalLink size={14} />
-        </a>
-        <a href={github} target="_blank" rel="noreferrer">
-          GitHub
-        </a>
+        {!local && <ShareOrganizer key={route} />}
+        <a href="#help">Organizer help</a>
       </footer>
       {prompt && (
         <Confirmation prompt={prompt} busy={busy} cancel={() => ask(null)} />

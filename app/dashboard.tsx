@@ -39,7 +39,7 @@ export function Welcome({
       <div className="intro">
         <div className="eyebrow">
           <FlaskConical size={18} />
-          Private practice
+          Practice elections
         </div>
         <h1>
           Run a STAR vote
@@ -65,12 +65,12 @@ export function Welcome({
         <div className="symbol">
           <UserRound size={27} />
         </div>
-        <h2>{signInNeeded ? "Organizer sign-in" : "Create your workspace"}</h2>
+        <h2>{signInNeeded ? "Sign up or sign in" : "Create your workspace"}</h2>
         {signInNeeded ? (
           <>
             <p>
-              Use your ChatGPT account to set up a practice group or return to
-              your elections.
+              Anyone with a ChatGPT account can create an organizer profile.
+              Returning? Use the same account to find your elections.
             </p>
             <a className="btn full" href={signIn} target="_top">
               Sign in with ChatGPT
@@ -79,8 +79,8 @@ export function Welcome({
         ) : (
           <>
             <p>
-              Your profile uses your ChatGPT sign-in. Return to this hosted site
-              on any computer to manage your elections.
+              Choose a fictional group name. Each organizer has a separate
+              workspace, even if two groups have the same name.
             </p>
             <label htmlFor="group">Practice group name</label>
             <input
@@ -243,7 +243,7 @@ export function Dashboard({ data }: { data: Workspace }) {
           <h2>Try the voter’s side</h2>
           <p>
             Open a fictional invitation, score each choice and return here to
-            close voting. Only you can see this exercise.
+            close voting. Other organizers have their own practice inboxes.
           </p>
           <a href="#inbox">Go to practice inbox</a>
         </div>
