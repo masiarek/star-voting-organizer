@@ -37,3 +37,7 @@ uv run --no-project --with playwright python tests/browser.py
 ```
 
 The workspace test runs the built Worker with two invented identities in an isolated local database. The concurrency test exercises competing writes. The browser exercise covers both organizer and voter screens. Passing these tests gives no evidence of external email delivery, real voter authentication or election security.
+
+## Licence
+
+Free to use, change and republish under the [MIT licence](https://github.com/masiarek/star-voting-organizer/blob/main/LICENSE). The vendored `scripts/vite/sites-vite-plugin.ts` keeps its [own MIT notice](scripts/vite/sites-vite-plugin.LICENSE).
