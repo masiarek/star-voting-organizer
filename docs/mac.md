@@ -1,10 +1,10 @@
 # Where should I run Organizer?
 
-**For a second computer, use [the hosted site](https://star-voting-organizer.mobileoleander3.chatgpt.site/).** Anyone can start their own organizer workspace. Sign in with the same ChatGPT account to return to yours. No router change, home server, new Mac or email provider is needed for this version. The hosted site and its database operate separately from the computer used to write the code. Your GitHub sign-in is needed only for source and issues.
+**For a second computer, use [the hosted site](https://star-voting-organizer.mobileoleander3.chatgpt.site/).** Anyone can start their own organizer workspace. Sign in with the same ChatGPT account to return to yours. No router change, home server, new Mac or email provider is needed for this version. The hosted site and its database operate separately from the computer used to write the code. A GitHub sign-in is needed only to report issues.
 
 ## Try a local copy
 
-The current Intel iMac has ample memory for one person to run the practice app. A Mac mini or Mac Studio can run the same project. Use a current Node.js LTS with npm (the project requires at least Node 22.13), Git and a web browser. Allow a few GB of free disk space for packages and builds. You can use the existing project folder or clone the private repository.
+The current Intel iMac has ample memory for one person to run the practice app. A Mac mini or Mac Studio can run the same project. Use a current Node.js LTS with npm (the project requires at least Node 22.13), Git and a web browser. Allow a few GB of free disk space for packages and builds. You can use the existing project folder or clone the repository.
 
 ```sh
 git clone https://github.com/masiarek/star-voting-organizer.git

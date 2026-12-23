@@ -13,7 +13,7 @@ The [Lab](https://masiarek.github.io/star-secure-spec/phase1/play.html) explores
 3. Open a message. To inspect it in a mail reader, choose **Preview in an email app** and save the example email. Only the organizer who created that election can use its link.
 4. Score the choices, check the ballot and cast it. Choose **Manage election**, then **Close voting** and confirm. No totals appear before closure. To run again, copy just the question and choices to a fresh draft.
 
-For your own example, choose **New election**. Try the snack example or add up to six choices and up to 50 fictional voters. A draft can have an empty list. Opening requires at least one voter. Sending messages is a separate action. Each email has one practice place. Each organizer plays every role in their own simulation. Use **Copy sign-up link** to share the homepage. Your elections and test messages stay in your workspace. GitHub access is separate and remains private.
+For your own example, choose **New election**. Try the snack example or add up to six choices and up to 50 fictional voters. A draft can have an empty list. Opening requires at least one voter. Sending messages is a separate action. Each email has one practice place. Each organizer plays every role in their own simulation. Use **Copy sign-up link** to share the homepage. Your elections and test messages stay in your workspace. The source code on GitHub is public and holds none of that data.
 
 ## Check the arithmetic
 

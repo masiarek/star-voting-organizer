@@ -82,8 +82,8 @@ export function Help() {
           certification.
         </p>
         <details>
-          <summary>Project links for GitHub collaborators</summary>
-          <p>These links require access to the private repository.</p>
+          <summary>Project links on GitHub</summary>
+          <p>The source code is public. Reporting an issue needs a GitHub account.</p>
           <p>
             <a href={github + "/issues/new/choose"}>Report an issue</a> ·{" "}
             <a href={github}>GitHub</a> ·{" "}
